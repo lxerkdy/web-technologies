@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Лаб 6 — Попап</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="topbar-link" href="#">Mail</a>
+  <a class="topbar-link" href="#">Images</a>
+
+  <div class="popup-wrap">
+    <!-- прихований, але фокусований чекбокс: стан попапу -->
+    <input class="toggle popup-toggle" type="checkbox" id="popup-toggle" aria-label="Відкрити меню застосунків">
+    <label class="popup-button" for="popup-toggle">&#9638;</label>
+
+    <div class="popup">
+      <div class="popup-scroll" tabindex="0">
+        <div class="apps">
+          <a class="app" href="#"><span class="app-icon">📅</span>Calendar</a>
+          <a class="app" href="#"><span class="app-icon">✉️</span>Mail</a>
+          <a class="app" href="#"><span class="app-icon">📰</span>News</a>
+          <a class="app" href="#"><span class="app-icon">🗺️</span>Map</a>
+          <a class="app" href="#"><span class="app-icon">📁</span>Files</a>
+          <a class="app" href="#"><span class="app-icon">👤</span>Contacts</a>
+          <a class="app" href="#"><span class="app-icon">🌐</span>Translate</a>
+          <a class="app" href="#"><span class="app-icon">▶️</span>Videos</a>
+          <a class="app" href="#"><span class="app-icon">🔍</span>Search</a>
+          <a class="app" href="#"><span class="app-icon">🖼️</span>Photos</a>
+          <a class="app" href="#"><span class="app-icon">🧩</span>Apps</a>
+          <a class="app" href="#"><span class="app-icon">📄</span>Documents</a>
+
+          <!-- додаткові іконки: з'являються після More -->
+          <a class="app app-extra" href="#"><span class="app-icon">💬</span>Chat</a>
+          <a class="app app-extra" href="#"><span class="app-icon">🎓</span>Classroom</a>
+          <a class="app app-extra" href="#"><span class="app-icon">🔖</span>Collection</a>
+          <a class="app app-extra" href="#"><span class="app-icon">🔴</span>Mars</a>
+          <a class="app app-extra" href="#"><span class="app-icon">✍️</span>Blogs</a>
+          <a class="app app-extra" href="#"><span class="app-icon">📣</span>Promos</a>
+        </div>
+      </div>
+      <input class="toggle more-toggle" type="checkbox" id="more-toggle" aria-label="Показати більше">
+      <label class="more-button" for="more-toggle">More</label>
+    </div>
+  </div>
+
+  <span class="topbar-bell">🔔</span>
+  <span class="topbar-avatar"></span>
+</header>
+
+</body>
+</html>

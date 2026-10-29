@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  padding-top: 60px;
+  font-family: Arial, sans-serif;
+}
+
+.content {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: #555;
+}
+
+.nav:after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.nav > li {
+  float: left;
+  position: relative;
+}
+
+.nav > li:last-child {
+  float: right;
+}
+
+.nav a {
+  display: block;
+  padding: 14px 22px;
+  color: #fff;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav .material-icons {
+  vertical-align: middle;
+}
+
+.nav li:hover > a {
+  background: #333;
+}
+
+.nav a.active {
+  background: #4caf50;
+}
+
+/* випадні меню */
+.nav ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 200px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: #444;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity .2s;
+}
+
+.nav li {
+  position: relative;
+}
+
+.nav li:hover > ul {
+  visibility: visible;
+  opacity: 1;
+}
+
+.nav ul ul {
+  top: 0;
+  left: 100%;
+}
+
+.nav > li:last-child > ul {
+  left: auto;
+  right: 0;
+}

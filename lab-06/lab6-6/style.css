@@ -1,0 +1,234 @@
+
+/* ---------- Базові стилі ---------- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #555;
+}
+
+
+/* ---------- Верхня панель ---------- */
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 14px;
+    padding: 10px 20px;
+}
+
+.topbar-link {
+    color: #555;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px 4px;
+    border-radius: 4px;
+}
+
+.topbar-link:hover {
+    background: #eee;
+}
+
+.topbar-link:focus {
+    outline: 2px solid #8ab4f8;
+}
+
+.topbar-bell {
+    font-size: 20px;
+}
+
+.topbar-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #444;
+}
+
+.lorem {
+    padding: 20px;
+    max-width: 500px;
+}
+
+
+/* ---------- Кнопка попапу ---------- */
+
+.popup-wrap {
+    position: relative;
+}
+
+.toggle {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+}
+
+/* Не використовуємо display: none,
+   щоб елемент залишався доступним для клавіатури. */
+
+.popup-button {
+    display: block;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    text-align: center;
+    font-size: 22px;
+    color: #666;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.popup-button:hover {
+    background: #eee;
+}
+
+.popup-toggle:focus + .popup-button {
+    outline: 2px solid #8ab4f8;
+}
+
+
+/* ---------- Попап ---------- */
+
+/* У закритому стані попап невидимий. */
+
+.popup {
+    position: absolute;
+    top: 46px;
+    right: -50px;
+    width: 380px;
+
+    background: #fff;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .3);
+
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity .2s, visibility 0s .2s;
+
+    z-index: 10;
+}
+
+/* Маленький трикутник над попапом. */
+
+.popup:before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    right: 62px;
+
+    width: 14px;
+    height: 14px;
+
+    background: #fff;
+    border-left: 1px solid #ccc;
+    border-top: 1px solid #ccc;
+
+    transform: rotate(45deg);
+}
+
+/* Відкриваємо попап, коли перемикач активний. */
+
+.popup-toggle:checked ~ .popup {
+    visibility: visible;
+    opacity: 1;
+    transition-delay: 0s;
+}
+
+
+/* ---------- Прокручувана зона ---------- */
+
+.popup-scroll {
+    max-height: 460px;
+    overflow-y: auto;
+    padding: 20px 10px 10px;
+
+    position: relative;
+    background: #fff;
+}
+
+.popup-scroll:focus {
+    outline: 2px solid #8ab4f8;
+    outline-offset: -2px;
+}
+
+
+/* ---------- Сітка застосунків ---------- */
+
+.apps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    height: 105px;
+    font-size: 14px;
+    color: #555;
+    text-decoration: none;
+
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.app-icon {
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+.app:hover {
+    border-color: #ddd;
+    background: #fafafa;
+}
+
+.app:focus {
+    outline: none;
+    border-color: #8ab4f8;
+    box-shadow: 0 0 0 1px #8ab4f8;
+}
+
+
+/* ---------- Додаткові іконки ---------- */
+
+/* Приховані, поки не натиснуто More. */
+
+.app-extra {
+    display: none;
+}
+
+.popup:has(.more-toggle:checked) .app-extra {
+    display: flex;
+}
+
+
+/* ---------- Кнопка More ---------- */
+
+.more-button {
+    display: block;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+
+    background: #f4f4f4;
+    color: #555;
+    cursor: pointer;
+}
+
+.more-button:hover {
+    background: #e6e6e6;
+}
+
+.more-toggle:focus + .more-button {
+    outline: 2px solid #8ab4f8;
+    outline-offset: -2px;
+}
