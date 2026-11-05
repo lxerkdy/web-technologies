@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather — New York, NY</title>
+  <link rel="preload" href="fonts/roboto-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="weather">
+    <header class="today">
+      <h1 class="today__city">New York, NY</h1>
+      <p class="today__date"><time datetime="2026-04-15">Tuesday, April 15th</time></p>
+      <p class="today__condition">Overcast</p>
+
+      <div class="today__main">
+        <div class="today__now">
+          <img class="today__icon" src="icons/weather04.png" width="72" height="72" alt="Overcast">
+          <p class="today__temp"><span>58</span><span class="today__unit">&deg;F</span></p>
+        </div>
+        <dl class="today__details">
+          <div><dt>Precipitation</dt><dd>100%</dd></div>
+          <div><dt>Humidity</dt><dd>97%</dd></div>
+          <div><dt>Wind</dt><dd>4 mph SW</dd></div>
+          <div><dt>Pollen Count</dt><dd>36</dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <section aria-labelledby="forecast-title">
+      <h2 class="visually-hidden" id="forecast-title">7-day forecast</h2>
+      <ul class="forecast">
+        <li class="day">
+          <h3 class="day__name">Today</h3>
+          <div class="day__icon"><img src="icons/weather07.png" width="50" height="50" alt="Thunderstorm with rain" loading="lazy"></div>
+          <p class="day__temp"><span class="day__high"><span class="visually-hidden">High </span>68&deg;</span><span class="day__low"><span class="visually-hidden">Low </span>36&deg;</span></p>
+          <p class="day__pollen">Pollen <b>36</b></p>
+        </li>
+        <li class="day">
+          <h3 class="day__name">Wednesday</h3>
+          <div class="day__icon"><img src="icons/weather01.png" width="50" height="50" alt="Sunny" loading="lazy"></div>
+          <p class="day__temp"><span class="day__high"><span class="visually-hidden">High </span>50&deg;</span><span class="day__low"><span class="visually-hidden">Low </span>39&deg;</span></p>
+          <p class="day__pollen">Pollen <b>36</b></p>
+        </li>
+        <li class="day">
+          <h3 class="day__name">Thursday</h3>
+          <div class="day__icon"><img src="icons/weather01.png" width="50" height="50" alt="Sunny" loading="lazy"></div>
+          <p class="day__temp"><span class="day__high"><span class="visually-hidden">High </span>55&deg;</span><span class="day__low"><span class="visually-hidden">Low </span>39&deg;</span></p>
+          <p class="day__pollen">Pollen <b>36</b></p>
+        </li>
+        <li class="day">
+          <h3 class="day__name">Friday</h3>
+          <div class="day__icon"><img src="icons/weather02.png" width="50" height="50" alt="Partly cloudy" loading="lazy"></div>
+          <p class="day__temp"><span class="day__high"><span class="visually-hidden">High </span>54&deg;</span><span class="day__low"><span class="visually-hidden">Low </span>43&deg;</span></p>
+          <p class="day__pollen">Pollen <b>36</b></p>
+        </li>
+        <li class="day">
+          <h3 class="day__name">Saturday</h3>
+          <div class="day__icon"><img src="icons/weather06.png" width="50" height="50" alt="Rain" loading="lazy"></div>
+          <p class="day__temp"><span class="day__high"><span class="visually-hidden">High </span>64&deg;</span><span class="day__low"><span class="visually-hidden">Low </span>46&deg;</span></p>
+          <p class="day__pollen">Pollen <b>36</b></p>
+        </li>
+        <li class="day">
+          <h3 class="day__name">Sunday</h3>
+          <div class="day__icon"><img src="icons/weather05.png" width="50" height="50" alt="Light rain" loading="lazy"></div>
+          <p class="day__temp"><span class="day__high"><span class="visually-hidden">High </span>64&deg;</span><span class="day__low"><span class="visually-hidden">Low </span>50&deg;</span></p>
+          <p class="day__pollen">Pollen <b>36</b></p>
+        </li>
+        <li class="day">
+          <h3 class="day__name">Monday</h3>
+          <div class="day__icon"><img src="icons/weather03.png" width="50" height="50" alt="Partly cloudy" loading="lazy"></div>
+          <p class="day__temp"><span class="day__high"><span class="visually-hidden">High </span>61&deg;</span><span class="day__low"><span class="visually-hidden">Low </span>50&deg;</span></p>
+          <p class="day__pollen">Pollen <b>36</b></p>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

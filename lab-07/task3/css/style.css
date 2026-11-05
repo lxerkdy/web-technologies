@@ -1,0 +1,216 @@
+/* ==========================================================================
+   Weather — Flexbox layout (mobile first)
+   ========================================================================== */
+
+:root {
+  --color-text-dark: #444;
+  --color-text: #666;
+  --color-muted: #888;
+  --color-border: #ccc;
+  --color-bg: #fff;
+  --color-page: #eceff1;
+
+  --font-main: "Roboto", Arial, sans-serif;
+
+  --pad: 16px;
+  --fs-city: 32px;
+  --fs-temp: 40px;
+  --fs-base: 14px;
+  --icon-current: 72px;
+  --icon-day: 50px;
+  --row-h: 70px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --pad: 28px;
+    --fs-city: 38px;
+    --fs-temp: 48px;
+    --fs-base: 16px;
+    --icon-current: 84px;
+    --icon-day: 58px;
+    --row-h: 78px;
+  }
+}
+
+body {
+  min-width: 320px;
+  font-family: var(--font-main);
+  font-size: var(--fs-base);
+  line-height: 1.4;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+/* На широких екранах віджет по центру */
+@media (min-width: 768px) {
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 16px;
+    background: var(--color-page);
+  }
+}
+
+.weather {
+  width: 100%;
+  max-width: 480px;
+  background: var(--color-bg);
+}
+
+@media (min-width: 768px) {
+  .weather {
+    max-width: 560px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+  }
+}
+
+/* ---------- Поточна погода ---------- */
+.today {
+  padding: 4px var(--pad) 20px;
+}
+
+.today__city {
+  font-size: var(--fs-city);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--color-text-dark);
+}
+
+.today__date {
+  margin-top: 6px;
+  color: var(--color-text);
+}
+
+.today__condition {
+  color: var(--color-text);
+}
+
+.today__main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px 24px;
+  margin-top: 8px;
+}
+
+.today__now {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.today__icon {
+  width: var(--icon-current);
+  height: var(--icon-current);
+}
+
+.today__temp {
+  display: flex;
+  align-items: flex-start;
+  font-size: var(--fs-temp);
+  font-weight: 300;
+  line-height: 1;
+  color: var(--color-text-dark);
+}
+
+.today__unit {
+  margin-top: 4px;
+  font-size: 0.4em;
+  font-weight: 300;
+  color: var(--color-muted);
+}
+
+.today__details {
+  flex: 1 1 160px;
+  padding-top: 4px;
+}
+
+.today__details div {
+  display: flex;
+  gap: 0.3em;
+}
+
+.today__details dt {
+  color: var(--color-muted);
+}
+
+.today__details dt::after {
+  content: ":";
+}
+
+.today__details dd {
+  color: var(--color-text-dark);
+}
+
+/* ---------- Прогноз на n днів ---------- */
+.forecast {
+  border-top: 1px solid var(--color-border);
+}
+
+.day {
+  display: flex;
+  align-items: center;
+  min-height: var(--row-h);
+  padding: 0 var(--pad);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.day__name {
+  flex: 0 0 27%;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+.day__icon {
+  display: flex;
+  flex: 0 0 22%;
+  justify-content: center;
+}
+
+.day__icon img {
+  width: var(--icon-day);
+  height: var(--icon-day);
+}
+
+.day__temp {
+  display: flex;
+  flex: 0 0 22%;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.07em;
+  line-height: 1.35;
+}
+
+.day__high {
+  color: var(--color-text-dark);
+}
+
+.day__low {
+  color: var(--color-muted);
+}
+
+.day__pollen {
+  flex: 1 1 auto;
+  padding-left: 8%;
+  color: var(--color-muted);
+}
+
+.day__pollen b {
+  font-weight: 400;
+  color: var(--color-text-dark);
+}
+
+/* ---------- Службове ---------- */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
