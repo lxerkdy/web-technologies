@@ -1,0 +1,37 @@
+:root {
+  --color-bg: #fff8f6;
+  --color-block: #fff;
+  --color-border: #ff5a36;
+  --color-text: #333;
+  --gap: 1rem;
+  --border-width: 2px;
+  --radius: 4px;
+  --font-main: "Poppins", Arial, Helvetica, sans-serif;
+  --sidebar-width: 12rem;
+  --ads-width: 10rem;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+}
+
+.page {
+  display: grid;
+  gap: var(--gap);
+  min-height: 100vh;
+  padding: var(--gap);
+}
+
+.block {
+  padding: 0.5rem 0.75rem;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-block);
+  font-size: 0.85rem;
+}
+
+.main {
+  min-height: 12rem;
+}

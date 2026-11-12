@@ -1,0 +1,121 @@
+:root {
+  --color-bg: #ececec;
+  --color-card: #fff;
+  --color-text: #222;
+  --color-button: #808080;
+  --color-button-hover: #5f5f5f;
+  --color-button-text: #fff;
+  --gap: 1rem;
+  --card-padding: 1.25rem;
+  --card-shadow: 0 1px 4px rgb(0 0 0 / 30%);
+  --font-text: Georgia, "Times New Roman", serif;
+  --font-button: Arial, Helvetica, sans-serif;
+}
+
+body {
+  padding: var(--gap);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-text);
+}
+
+/* mobile-first: 1 колонка */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap);
+  list-style: none;
+}
+
+.card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-width: 0;            /* картка не розпирає сітку */
+  background-color: var(--color-card);
+  box-shadow: var(--card-shadow);
+}
+
+.card__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-height: 0;
+  padding: var(--card-padding);
+  overflow-wrap: anywhere;  /* довгі слова не вилазять за межі */
+}
+
+.card__title {
+  font-size: 1.1rem;
+}
+
+.card__subtitle {
+  font-size: 1rem;
+}
+
+.card__text {
+  overflow: auto;           /* переповнення довгого тексту */
+  font-size: 0.9rem;
+}
+
+.card__diagram {
+  width: 100%;
+  height: auto;
+}
+
+.card__button {
+  margin-block-start: auto; /* кнопка завжди внизу картки */
+  padding: 0.6rem 1rem;
+  border: 0;
+  background-color: var(--color-button);
+  color: var(--color-button-text);
+  font-family: var(--font-button);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.card__button:hover,
+.card__button:focus-visible {
+  background-color: var(--color-button-hover);
+}
+
+/* >= 576px: 2 колонки, перша картка на всю ширину */
+@media (min-width: 576px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card--featured {
+    grid-column: 1 / -1;
+  }
+}
+
+/* >= 768px: макети із завдання */
+@media (min-width: 768px) {
+  /* велика картка зліва на 2 рядки, решта у 3 колонки */
+  .cards {
+    grid-template-columns: 2fr repeat(3, 1fr);
+  }
+
+  .card--featured {
+    grid-column: 1;
+    grid-row: span 2;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

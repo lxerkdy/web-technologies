@@ -1,0 +1,79 @@
+/* Спосіб 1: column grids + rows (позиціонування по лініях), mobile-first */
+
+/* Mobile: одна колонка, порядок задається порядком у DOM */
+.page {
+  grid-template-columns: 1fr;
+}
+
+/* Tablet >= 768px */
+@media (min-width: 768px) {
+  .page {
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: auto auto 1fr auto;
+  }
+
+  .header,
+  .nav {
+    grid-column: 1 / -1;
+  }
+
+  .sidebar {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .main {
+    grid-column: 2;
+    grid-row: 3;
+  }
+
+  .ads {
+    grid-column: 1;
+    grid-row: 4;
+  }
+
+  .footer {
+    grid-column: 2;
+    grid-row: 4;
+  }
+}
+
+/* Desktop >= 1024px */
+@media (min-width: 1024px) {
+  .page {
+    grid-template-columns: var(--sidebar-width) 1fr var(--ads-width);
+  }
+
+  .header,
+  .footer {
+    grid-column: 1 / -1;
+  }
+
+  .header {
+    grid-row: 1;
+  }
+
+  .sidebar {
+    grid-column: 1;
+    grid-row: 2 / 4;
+  }
+
+  .nav {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .main {
+    grid-column: 2;
+    grid-row: 3;
+  }
+
+  .ads {
+    grid-column: 3;
+    grid-row: 2 / 4;
+  }
+
+  .footer {
+    grid-row: 4;
+  }
+}

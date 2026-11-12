@@ -1,0 +1,51 @@
+:root {
+  --color-node: #fdd941;
+  --color-text: #fff;
+  --gap: 0.5rem;
+  --node-height: 4rem;
+  --font-main: "Times New Roman", Times, serif;
+}
+
+body {
+  padding: var(--gap);
+  font-family: var(--font-main);
+}
+
+.tree {
+  display: grid;
+  gap: var(--gap);
+  counter-reset: node;
+}
+
+.node {
+  display: flex;
+  min-width: 0;
+  background-color: var(--color-node);
+  color: var(--color-text);
+  counter-increment: node;
+}
+
+/* Нумерація через generated content */
+.node::before {
+  content: counter(node);
+}
+
+/* Рівні зверху вниз: 1, 2, 3, 4, 6, 12 блоків */
+
+.tree {
+  grid-template-columns: repeat(12, 1fr);
+}
+
+.node {
+  align-items: center;
+  justify-content: center;
+  min-height: var(--node-height);
+  font-size: clamp(0.9rem, 3vw, 2.5rem);
+}
+
+.node--l1 { grid-column: span 12; }
+.node--l2 { grid-column: span 6; }
+.node--l3 { grid-column: span 4; }
+.node--l4 { grid-column: span 3; }
+.node--l5 { grid-column: span 2; }
+.node--l6 { grid-column: span 1; }
