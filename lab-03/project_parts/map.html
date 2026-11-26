@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Завдання 5. Карта</title>
+  <style>
+    body { margin: 0; padding: 20px; font-family: Arial, sans-serif; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    a.back { display: inline-block; margin: 20px 0; font-size: 16px; }
+    /* картинка НЕ масштабується: координати в <area> задані для розміру 893x603 */
+    .scroll { max-width: 100%; overflow-x: auto; }
+    .scroll img { display: block; max-width: none; }
+  </style>
+</head>
+<body>
+  <h1>Карта України</h1>
+  <div class="scroll">
+    <img src="../img/ukraine.png" width="893" height="603" usemap="#ukraine-map" alt="Карта України">
+    <map name="ukraine-map">
+    <area shape="poly" coords="87,248,55,231,50,246,24,279,14,295,52,328,105,331,111,333" alt="Закарпатська область" title="Закарпатська область" href="https://uk.wikipedia.org/wiki/Закарпатська_область" target="_blank">
+    <area shape="poly" coords="111,333,132,340,178,261,137,226,87,248" alt="Івано-Франківська область" title="Івано-Франківська область" href="https://uk.wikipedia.org/wiki/Івано-Франківська_область" target="_blank">
+    <area shape="poly" coords="87,248,137,226,150,161,93,137,81,151,55,231" alt="Львівська область" title="Львівська область" href="https://uk.wikipedia.org/wiki/Львівська_область" target="_blank">
+    <area shape="poly" coords="137,226,178,261,212,253,212,168,176,155,150,161" alt="Тернопільська область" title="Тернопільська область" href="https://uk.wikipedia.org/wiki/Тернопільська_область" target="_blank">
+    <area shape="poly" coords="150,161,176,155,188,44,86,68,110,119,93,137" alt="Волинська область" title="Волинська область" href="https://uk.wikipedia.org/wiki/Волинська_область" target="_blank">
+    <area shape="poly" coords="260,282,212,253,178,261,132,340,148,346,200,306,229,306,264,294" alt="Чернівецька область" title="Чернівецька область" href="https://uk.wikipedia.org/wiki/Чернівецька_область" target="_blank">
+    <area shape="poly" coords="491,163,513,164,531,150,571,39,520,14,477,29,415,79,398,78" alt="Чернігівська область" title="Чернігівська область" href="https://uk.wikipedia.org/wiki/Чернігівська_область" target="_blank">
+    <area shape="poly" coords="212,253,260,282,304,194,259,154,212,168" alt="Хмельницька область" title="Хмельницька область" href="https://uk.wikipedia.org/wiki/Хмельницька_область" target="_blank">
+    <area shape="poly" coords="407,322,398,316,351,341,372,403,353,432,320,439,305,504,339,518,372,511,401,482,425,432,456,426" alt="Одеська область" title="Одеська область" href="https://uk.wikipedia.org/wiki/Одеська_область" target="_blank">
+    <area shape="poly" coords="260,282,264,294,272,292,315,310,348,331,351,341,398,316,403,294,398,243,354,194,304,194" alt="Вінницька область" title="Вінницька область" href="https://uk.wikipedia.org/wiki/Вінницька_область" target="_blank">
+    <area shape="poly" coords="176,155,212,168,259,154,282,67,188,44" alt="Рівненська область" title="Рівненська область" href="https://uk.wikipedia.org/wiki/Рівненська_область" target="_blank">
+    <area shape="poly" coords="398,243,491,163,398,78,389,78,354,194" alt="Київська область" title="Київська область" href="https://uk.wikipedia.org/wiki/Київська_область" target="_blank">
+    <area shape="poly" coords="304,194,354,194,389,78,334,76,282,67,259,154" alt="Житомирська область" title="Житомирська область" href="https://uk.wikipedia.org/wiki/Житомирська_область" target="_blank">
+    <area shape="poly" coords="617,444,524,497,510,511,558,583,606,569,701,518,625,461,634,451" alt="Автономна Республіка Крим" title="Автономна Республіка Крим" href="https://uk.wikipedia.org/wiki/Автономна_Республіка_Крим" target="_blank">
+    <area shape="poly" coords="456,426,463,425,485,431,556,345,407,322" alt="Миколаївська область" title="Миколаївська область" href="https://uk.wikipedia.org/wiki/Миколаївська_область" target="_blank">
+    <area shape="poly" coords="491,163,398,243,403,294,535,244,513,164" alt="Черкаська область" title="Черкаська область" href="https://uk.wikipedia.org/wiki/Черкаська_область" target="_blank">
+    <area shape="poly" coords="403,294,398,316,407,322,556,345,563,343,563,274,535,244" alt="Кіровоградська область" title="Кіровоградська область" href="https://uk.wikipedia.org/wiki/Кіровоградська_область" target="_blank">
+    <area shape="poly" coords="617,444,571,349,563,343,556,345,485,431,563,457,524,497" alt="Херсонська область" title="Херсонська область" href="https://uk.wikipedia.org/wiki/Херсонська_область" target="_blank">
+    <area shape="poly" coords="563,274,648,223,650,186,531,150,513,164,535,244" alt="Полтавська область" title="Полтавська область" href="https://uk.wikipedia.org/wiki/Полтавська_область" target="_blank">
+    <area shape="poly" coords="571,349,692,312,700,285,648,223,563,274,563,343" alt="Дніпропетровська область" title="Дніпропетровська область" href="https://uk.wikipedia.org/wiki/Дніпропетровська_область" target="_blank">
+    <area shape="poly" coords="692,312,571,349,617,444,634,451,644,439,716,418,730,405" alt="Запорізька область" title="Запорізька область" href="https://uk.wikipedia.org/wiki/Запорізька_область" target="_blank">
+    <area shape="poly" coords="759,261,700,285,692,312,730,405,744,392,782,389,847,337" alt="Донецька область" title="Донецька область" href="https://uk.wikipedia.org/wiki/Донецька_область" target="_blank">
+    <area shape="poly" coords="531,150,650,186,680,148,601,54,571,39" alt="Сумська область" title="Сумська область" href="https://uk.wikipedia.org/wiki/Сумська_область" target="_blank">
+    <area shape="poly" coords="700,285,759,261,785,185,773,184,744,151,682,151,680,148,650,186,648,223" alt="Харківська область" title="Харківська область" href="https://uk.wikipedia.org/wiki/Харківська_область" target="_blank">
+    <area shape="poly" coords="759,261,847,337,854,331,873,212,854,194,785,185" alt="Луганська область" title="Луганська область" href="https://uk.wikipedia.org/wiki/Луганська_область" target="_blank">
+    </map>
+  </div>
+  <a class="back" href="../index.html">Повернутись на головну</a>
+</body>
+</html>
