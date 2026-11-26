@@ -1,0 +1,86 @@
+body {
+    margin: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.trip {
+    background-color: rgb(255, 165, 0);
+    width: 500px;
+    padding: 20px;
+    color: white;
+}
+
+.trip-title {
+    font-size: 25px;
+    font-weight: 900;
+    margin: 0 0 10px 0;
+}
+
+.stage-list,
+.task-list {
+    list-style-type: none;
+    list-style-position: inside;
+    margin: 0;
+}
+
+.stage,
+.task {
+    background-repeat: no-repeat;
+    background-size: 30px 30px;
+}
+
+.stage-list {
+    background-color: rgb(103, 158, 128);
+    padding: 0 20px 0 50px;
+    margin-bottom: 10px;
+}
+
+.stage-list:last-child {
+    margin-bottom: 0;
+}
+
+.stage {
+    margin-left: -50px;
+    padding-left: 50px;
+    background-image: url("icons/checklist.svg");
+    background-position: 10px 5px;
+}
+
+.task-list {
+    padding: 0;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.task {
+    background-color: rgb(153, 180, 102);
+    margin-bottom: 10px;
+    padding-left: 40px;
+    background-position: 5px center;
+}
+
+.task-route    { background-image: url("icons/mobile.svg"); }
+.task-tickets  { background-image: url("icons/confirmation_number.svg"); }
+.task-hotel    { background-image: url("icons/bed.svg"); }
+.task-car      { background-image: url("icons/car_rental.svg"); }
+.task-bar      { background-image: url("icons/local_bar.svg"); }
+.task-casino   { background-image: url("icons/casino.svg"); }
+.task-museum   { background-image: url("icons/museum.svg"); }
+.task-festival { background-image: url("icons/festival.svg"); }
+
+.stage-name,
+.task-name {
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+.stage-name {
+    font-size: 20px;
+    font-weight: 700;
+    background-color: rgb(199, 124, 106);
+    margin-bottom: 10px;
+}
+
+.task-name {
+    background-color: rgb(218, 106, 32);
+}

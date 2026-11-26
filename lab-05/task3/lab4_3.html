@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №5 — Завдання 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="page-title">Анкета користувача</h1>
+  <form class="survey" action="" method="get" enctype="multipart/form-data" id="survey">
+
+    <fieldset class="group">
+      <legend class="group-title">Особисті дані</legend>
+      <p class="field"><label class="label" for="fullname">Прізвище та ім'я:</label><br>
+        <input class="control" type="text" id="fullname" name="fullname" value="" placeholder="Іваненко Олександр" required tabindex="1"></p>
+      <p class="field"><label class="label" for="city">Місто:</label><br>
+        <input class="control" type="text" id="city" name="city" value="" placeholder="Чернівці" list="cities" tabindex="2">
+        <datalist id="cities">
+          <option value="Чернівці"></option>
+          <option value="Київ"></option>
+          <option value="Львів"></option>
+          <option value="Одеса"></option>
+          <option value="Харків"></option>
+        </datalist></p>
+      <p class="field"><label class="label" for="birth">Дата народження:</label><br>
+        <input class="control" type="date" id="birth" name="birth" value="" tabindex="3"></p>
+      <p class="field">Стать:<br>
+        <input type="radio" id="g1" name="gender" value="male" tabindex="4"><label class="option" for="g1">Чоловіча</label>
+        <input type="radio" id="g2" name="gender" value="female" tabindex="5"><label class="option" for="g2">Жіноча</label>
+        <input type="radio" id="g3" name="gender" value="other" tabindex="6"><label class="option" for="g3">Інша</label></p>
+    </fieldset>
+
+    <fieldset class="group">
+      <legend class="group-title">Контакти та обліковий запис</legend>
+      <p class="field"><label class="label" for="email">Email:</label><br>
+        <input class="control" type="email" id="email" name="email" value="" placeholder="name@example.com" autocomplete="off"
+               pattern="[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}" required tabindex="7"></p>
+      <p class="field"><label class="label" for="phone">Мобільний телефон:</label><br>
+        <input class="control" type="tel" id="phone" name="phone" value="" placeholder="+380501234567"
+               pattern="\+380[0-9]{9}" required tabindex="8"></p>
+      <p class="field"><label class="label" for="pwd">Пароль (6 символів: велика, мала літери та цифра):</label><br>
+        <input class="control" type="password" id="pwd" name="password" value="" placeholder="Abc123" maxlength="6"
+               pattern="(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z]).{6}" required tabindex="9"></p>
+    </fieldset>
+
+    <fieldset class="group">
+      <legend class="group-title">Освіта та інтереси</legend>
+      <p class="field">Курс навчання:<br>
+        <input type="radio" id="c1" name="course" value="1" tabindex="10"><label class="option" for="c1">1 курс</label>
+        <input type="radio" id="c2" name="course" value="2" checked tabindex="11"><label class="option" for="c2">2 курс</label>
+        <input type="radio" id="c3" name="course" value="3" tabindex="12"><label class="option" for="c3">3 курс</label></p>
+      <p class="field">Цікаві теми:<br>
+        <input type="checkbox" id="i1" name="interest" value="web" tabindex="13"><label class="option" for="i1">Веб-розробка</label>
+        <input type="checkbox" id="i2" name="interest" value="ai" tabindex="14"><label class="option" for="i2">Штучний інтелект</label>
+        <input type="checkbox" id="i3" name="interest" value="games" tabindex="15"><label class="option" for="i3">Ігри</label>
+        <input type="checkbox" id="i4" name="interest" value="design" tabindex="16"><label class="option" for="i4">Дизайн</label></p>
+      <p class="field"><label class="label" for="lang">Основна мова програмування:</label><br>
+        <select class="control" id="lang" name="lang" tabindex="17">
+          <option value="c">C</option>
+          <option value="cpp">C++</option>
+          <option value="java" selected>Java</option>
+          <option value="csharp">C#</option>
+          <option value="python">Python</option>
+        </select></p>
+      <p class="field"><label class="label" for="skills">Інші технології (Ctrl + клік для кількох):</label><br>
+        <select class="control" id="skills" name="skills" multiple size="6" tabindex="18">
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="js">JavaScript</option>
+          <option value="sql">SQL</option>
+          <option value="git">Git</option>
+          <option value="docker">Docker</option>
+        </select></p>
+      <p class="field"><label class="label" for="hobby">Хобі:</label><br>
+        <select class="control" id="hobby" name="hobby" tabindex="19">
+          <optgroup label="Спорт">
+            <option value="football">Футбол</option>
+            <option value="running">Біг</option>
+            <option value="swimming">Плавання</option>
+          </optgroup>
+          <optgroup label="Музика">
+            <option value="guitar">Гітара</option>
+            <option value="piano">Фортепіано</option>
+            <option value="singing">Спів</option>
+          </optgroup>
+          <optgroup label="Мистецтво">
+            <option value="drawing">Малювання</option>
+            <option value="photo">Фотографія</option>
+            <option value="crafts">Рукоділля</option>
+          </optgroup>
+          <optgroup label="Подорожі">
+            <option value="hiking">Походи</option>
+            <option value="cities">Міста</option>
+            <option value="sea">Море</option>
+          </optgroup>
+        </select></p>
+      <p class="field">Бажаний формат роботи:<br>
+        <input type="radio" id="w1" name="work" value="office" tabindex="20"><label class="option" for="w1">Офіс</label>
+        <input type="radio" id="w2" name="work" value="remote" tabindex="21"><label class="option" for="w2">Віддалено</label>
+        <input type="radio" id="w3" name="work" value="hybrid" tabindex="22"><label class="option" for="w3">Гібрид</label></p>
+    </fieldset>
+
+    <fieldset class="group">
+      <legend class="group-title">Додатково</legend>
+      <p class="field"><label class="label" for="about">Про себе:</label><br>
+        <textarea class="control" id="about" name="about" rows="4" cols="40" placeholder="Коротко розкажіть про себе" tabindex="23"></textarea></p>
+      <p class="field"><label class="label" for="audio">Аудіо-файли (кілька):</label><br>
+        <input class="control" type="file" id="audio" name="audio" accept="audio/*" multiple tabindex="24"></p>
+    </fieldset>
+
+    <p class="actions">
+      <button class="btn" type="submit" name="send" value="get" formmethod="get" tabindex="25">Надіслати (GET)</button>
+      <button class="btn" type="submit" name="send" value="post" formmethod="post" formenctype="multipart/form-data" tabindex="26">Надіслати (POST, multipart)</button>
+      <button class="btn btn-reset" type="reset" tabindex="27">Очистити</button>
+    </p>
+  </form>
+
+</body>
+</html>

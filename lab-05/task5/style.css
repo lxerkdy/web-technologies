@@ -1,0 +1,88 @@
+body {
+    margin: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+.demo {
+    margin-bottom: 50px;
+}
+
+.demo-title {
+    margin: 0 0 15px 20px;
+}
+
+.size-box {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    padding: 20px;
+    border: 5px solid #1b4f8a;
+    background-color: #dbe7f5;
+    margin: 20px;
+}
+
+.size-text {
+    margin: 0 0 8px 0;
+}
+
+.size-content {
+    box-sizing: content-box;
+}
+
+.size-border {
+    box-sizing: border-box;
+}
+
+.clip-box {
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+    width: 200px;
+    max-height: 80px;
+    margin: 20px 10px 110px 10px;
+    border: 2px solid #7a2f2f;
+    background-color: #f7e6e6;
+    font-size: 14px;
+}
+
+.clip-visible { overflow: visible; }
+.clip-hidden  { overflow: hidden; }
+.clip-scroll  { overflow: scroll; }
+.clip-auto    { overflow: auto; }
+
+.menu {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu-item {
+    display: inline-block;
+}
+
+.menu-link {
+    display: block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    background-color: #1b4f8a;
+}
+
+.menu-link:hover {
+    background-color: #0f2f55;
+}
+
+
+/*
+display: none повністю прибирає елемент із розкладки:
+він не займає місця на сторінці.
+
+На відміну від visibility: hidden, де місце зберігається,
+або opacity: 0, де елемент невидимий, але все ще займає місце
+та може реагувати на взаємодію.
+*/
+
+.menu-item-hidden {
+    display: none;
+}

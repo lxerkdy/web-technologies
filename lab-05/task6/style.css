@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1b2a41;
+    background-color: #1b2a41;
+    background-image: url('img/bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main {
+    box-sizing: border-box;
+    max-width: 900px;
+    min-width: 320px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+h1 {
+    margin: 0;
+}
+
+h2 {
+    margin: 30px 0 10px 0;
+    font-size: 20px;
+}
+
+.subtitle {
+    margin: 5px 0 0 0;
+    color: #4a5a70;
+}
+
+section > div > p {
+    margin: 0;
+}
+
+.tags div {
+    display: inline;
+    width: 200px;
+    height: 100px;
+    margin-right: 6px;
+    background-color: #fbd38d;
+}
+
+.tags span {
+    display: block;
+    width: 150px;
+    margin-top: 6px;
+    padding: 4px 8px;
+    background-color: #9ae6b4;
+}
+
+.tags span:first-of-type {
+    margin-top: 12px;
+}
+
+.repeat div {
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+    width: 350px;
+    height: 200px;
+    margin: 0 10px 10px 0;
+    border: 1px solid #1b2a41;
+    background-color: #e8f7fe;
+    background-image: url('img/icon.png');
+    background-position: 0 0;
+    background-size: 60px 60px;
+}
+
+.repeat div p {
+    display: inline-block;
+    padding: 4px 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+    font-weight: 700;
+}
+
+.repeat-x     { background-repeat: repeat-x; }  
+.repeat-y     { background-repeat: repeat-y; }
+.repeat-space { background-repeat: space; }
+.repeat-round { background-repeat: round; }
+
+.size div {
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+    width: 300px;
+    height: 200px;
+    margin: 0 10px 10px 0;
+    border: 2px solid #1b2a41;
+    background-color: #fff;
+    background-image: url('img/photo.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.size div p {
+    display: inline-block;
+    margin: 0;
+    padding: 4px 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+    font-weight: 700;
+}
+
+.size-contain { background-size: contain; }
+.size-cover   { background-size: cover; }
+
+.attachment div {
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+    width: 380px;
+    max-height: 150px;
+    margin: 0 10px 10px 0;
+    padding: 8px;
+    overflow: auto;
+    border: 1px solid #1b2a41;
+    background-color: #fff7e0;
+    background-image: url('img/icon.png');
+    background-repeat: no-repeat;
+    background-position: right top;
+}
+
+.attachment div p {
+    margin: 0 0 8px 0;
+}
+
+.att-scroll { background-attachment: scroll; }
+.att-local  { background-attachment: local; }
