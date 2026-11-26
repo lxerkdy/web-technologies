@@ -1,0 +1,53 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+h1 {
+  color: red;
+  font-size: 32px;
+  margin: 10px 0;
+}
+h2 {
+  font-style: italic;
+  font-size: 22px;
+  margin: 10px 0 14px;
+}
+p {
+  margin: 3px 0;
+  line-height: 1.3;
+}
+hr {
+  width: 60%;
+  height: 5px;
+  border: 0;
+  background-color: green;
+  margin: 18px auto;
+}
+sub, sup { font-size: 12px; }
+
+.card {
+  width: 760px;
+  padding: 10px 20px 20px;
+  border: 1px solid #9999ff;
+  text-align: center;
+}
+.name {
+  font-weight: bold;
+  font-size: 18px;
+}
+.amount { font-size: 14px; }
+.extra {
+  font-size: 14px;
+  text-decoration: underline;
+}
+.old { text-decoration: line-through; }
+.mark { background-color: yellow; font-size: 14px; }
+
+#footer {
+  font-family: "Courier New", Courier, monospace;
+  font-style: italic;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
